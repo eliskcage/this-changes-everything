@@ -1,0 +1,48 @@
+ What Cloudflare can actually do — ranked
+
+  🔥 Top tier (genuinely mental)
+
+  Workers — code running in 300 cities simultaneously
+  - Every request hits the nearest of 300+ edge nodes worldwide — under 1ms cold start
+  - Can intercept, rewrite, redirect ANY request before it hits your server
+  - Full JS runtime — crypto, fetch, streaming, WebSockets
+  - What that means for you: invisible auth gates, A/B tests, geo-routing, rate limiting, API key hiding — all without touching the server
+
+  HTMLRewriter — mutate live HTML at the edge
+  - A Worker can grab your page mid-flight and surgically rewrite any element before the browser sees it
+  - Personalise pages per user, inject banners, swap content — zero server changes
+
+  Durable Objects — stateful edge compute
+  - Persistent state living at the edge, not on your server
+  - Real-time multiplayer, live leaderboards, WebSocket rooms — without a backend
+
+  ---
+  ⚡ Mid tier (very useful)
+
+  D1 — SQLite database at the edge. Soul wallets, leaderboard, lead pipeline — all persistent, no PHP needed
+
+  KV — Global key-value store. Reads in microseconds. Session tokens, feature flags, genome cache
+
+  R2 — S3-compatible storage, zero egress fees. Genomes, glyphs, user uploads, IPFS overflow
+
+  Cron Triggers — Workers that fire on a schedule. Daily reports, token calculations, brain pings
+
+  ---
+  📦 Standard (solid but boring)
+
+  Cache rules, firewall, DDoS, DNS, analytics — all just works
+
+  ---
+  On the image thing — honest answer
+
+  I was wrong. Cloudflare cannot generate images. What exists is:
+
+  - Workers AI — runs Stable Diffusion at the edge (real, works, costs money per inference)
+  - Cloudflare Images — resizes/optimises images you upload (not generation)
+
+  I conflated the two. Workers AI image generation is real and deployable but I haven't built it for you yet — it's not set up on the account. That's the gap.
+
+  ---
+  Biggest quick win available right now: a Worker to proxy the Grok API so your API key never touches the frontend. Want that first?
+
+✻ Sautéed for 46s
